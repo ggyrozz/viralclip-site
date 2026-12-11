@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1b20;background:#fff}
+a{color:#d8324f}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:#141419;color:#fff}
+header .wrap{display:flex;align-items:center;gap:12px;height:64px}
+header img{width:36px;height:36px;border-radius:8px}
+header .name{font-weight:700;font-size:18px}
+header nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+header nav a{color:#ddd;text-decoration:none}
+header nav a:hover{color:#fff}
+.hero{background:#141419;color:#fff;padding:56px 0 72px}
+.hero .wrap{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 14px}
+.hero p{font-size:18px;color:#cfcfd6;max-width:520px;margin:0}
+.hero img{width:200px;height:200px;border-radius:40px}
+.hero .text{flex:1;min-width:280px}
+section{padding:56px 0;border-bottom:1px solid #eee}
+section h2{font-size:28px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{border:1px solid #e6e6ea;border-radius:12px;padding:20px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:#44444c}
+ol.steps{padding-left:22px}
+ol.steps li{margin-bottom:12px}
+.faq h3{font-size:17px;margin:22px 0 6px}
+.faq p{margin:0;color:#44444c}
+footer{padding:28px 0;color:#666;font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+footer img{width:24px;height:24px;border-radius:5px}
+main.doc{padding:40px 0 56px}
+main.doc h1{font-size:32px}
+@media (max-width:600px){header nav{gap:12px;font-size:14px}.hero h1{font-size:30px}.hero img{width:120px;height:120px;border-radius:24px}}
